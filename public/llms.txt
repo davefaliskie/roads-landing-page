@@ -74,5 +74,5 @@ Pricing (USD):
 ## Optional
 
 - [The evolution of audio](https://roadsaudio.com/blogs/the-evolution-of-audio-from-radio-to-roads): From radio to podcasts to Roads
-- [Black Friday deal](https://roadsaudio.com/black-friday): Roads Audio Plus Lifetime promotion, Nov 26 to Dec 1, 2026
+- [Roads Audio Plus Lifetime](https://roadsaudio.com/lifetime): Pay once for every Plus feature, with no subscription
 - [Delete your account](https://roadsaudio.com/delete-account): How to delete a Roads account and its data

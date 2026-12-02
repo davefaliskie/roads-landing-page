@@ -25,10 +25,10 @@ const DynamicMeta = () => {
     <Head>
       {/* PRIMARY META */}
       <meta name="mobile-web-app-capable" content="yes" />
-      <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
 
       {/* Favicon icons */}
-      <link rel="icon" href="/favicon/favicon2.ico" />
+      <link rel="icon" href="/favicon.ico" sizes="any" />
       <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
       <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png" />
 
@@ -36,8 +36,18 @@ const DynamicMeta = () => {
       <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
 
       {/* Favicon PWA / Android */}
-      <link rel="icon" type="image/png" sizes="192x192" href="/favicon/icon-192x192.png" />
-      <link rel="icon" type="image/png" sizes="512x512" href="/favicon/icon-512x512.png" />
+      <link
+        rel="icon"
+        type="image/png"
+        sizes="192x192"
+        href="/favicon/android-chrome-192x192.png"
+      />
+      <link
+        rel="icon"
+        type="image/png"
+        sizes="512x512"
+        href="/favicon/android-chrome-512x512.png"
+      />
 
       {/* Favicon Manifest */}
       <link rel="manifest" href="/favicon/site.webmanifest" />
@@ -51,6 +61,12 @@ const DynamicMeta = () => {
       <meta property="og:title" content={currentMeta.title} />
       <meta property="og:description" content={currentMeta.description} />
       <meta property="og:image" content={metaImage} />
+      {currentMeta.imageWidth && (
+        <>
+          <meta property="og:image:width" content={currentMeta.imageWidth} />
+          <meta property="og:image:height" content={currentMeta.imageHeight} />
+        </>
+      )}
       <meta property="og:url" content={canonical} />
       <meta property="og:site_name" content="Roads Audio" />
       <meta itemProp="image" content={metaImage} />
@@ -67,14 +83,14 @@ const DynamicMeta = () => {
           <meta name="twitter:app:name:iphone" content="Roads" />
           <meta name="twitter:app:id:iphone" content="6443961864" />
           <meta name="twitter:app:name:googleplay" content="Roads" />
-          <meta name="twitter:app:id:com.onemanstartup.roads" />
+          <meta name="twitter:app:id:googleplay" content="com.onemanstartup.roads" />
         </>
       ) : (
         <>
-          <meta property="twitter:card" content="summary_large_image" />
-          <meta property="twitter:title" content={currentMeta.title} />
-          <meta property="twitter:description" content={currentMeta.description} />
-          <meta property="twitter:image" content={metaImage} />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:title" content={currentMeta.title} />
+          <meta name="twitter:description" content={currentMeta.description} />
+          <meta name="twitter:image" content={metaImage} />
         </>
       )}
     </Head>

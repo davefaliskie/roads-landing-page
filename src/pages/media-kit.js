@@ -7,7 +7,7 @@ import Link from 'next/link';
 import GetAppLink from '@/components/home/GetAppLink';
 import landing from '@/styles/Landing.module.scss';
 import styles from '@/styles/MediaKit.module.scss';
-import { renderSchemaScript } from '@/utils/schema';
+import { generateAppSchema, renderSchemaScript } from '@/utils/schema';
 
 const CONTACT_EMAIL = 'dave@roadsaudio.com';
 const SCREENSHOT_DIR = '/media-kit/framed';
@@ -162,22 +162,7 @@ const coverage = [
 ];
 
 // Tells search engines and AI assistants what the page is about.
-const appSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'MobileApplication',
-  name: 'Roads Audio',
-  description: blurbs[1].body,
-  url: 'https://roadsaudio.com',
-  image: 'https://roadsaudio.com/media-kit/logos/roads-audio-app-icon-1024.png',
-  operatingSystem: 'iOS, Android',
-  applicationCategory: 'SocialNetworkingApplication',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-  installUrl: [
-    'https://apps.apple.com/us/app/roads-audio-chat-with-friends/id6443961864',
-    'https://play.google.com/store/apps/details?id=com.onemanstartup.roads',
-  ],
-  author: { '@type': 'Person', name: 'Dave Faliskie', url: 'https://roadsaudio.com/media-kit' },
-};
+const appSchema = generateAppSchema(blurbs[1].body);
 
 const jumpLinks = [
   { href: '#story', label: 'The story' },

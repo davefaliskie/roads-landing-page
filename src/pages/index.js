@@ -5,9 +5,15 @@ import Head from 'next/head';
 import { useEffect, useRef } from 'react';
 import AppLinks from '@/components/AppLinks';
 import HomeHero from '@/components/home/HomeHero';
-import BlackFridayBanner from '@/components/home/BlackFridayBanner';
 import StickyDownload from '@/components/home/StickyDownload';
-import { generateFAQSchema, renderSchemaScript } from '@/utils/schema';
+import metaConfig from '@/utils/metaConfig';
+import {
+  generateAppSchema,
+  generateFAQSchema,
+  generateOrganizationSchema,
+  generateWebSiteSchema,
+  renderSchemaScript,
+} from '@/utils/schema';
 
 const steps = [
   {
@@ -166,6 +172,12 @@ const faqItems = [
 ];
 
 const faqSchema = generateFAQSchema(faqItems);
+// The app, the brand and the site itself, for search results and AI assistants.
+const siteSchemas = [
+  generateAppSchema(metaConfig.default.description),
+  generateOrganizationSchema(),
+  generateWebSiteSchema(),
+];
 
 // The sticky download bar stays hidden while either of these is on screen.
 const downloadSections = [`.${styles.hero}`, '#get-roads'];
@@ -235,8 +247,10 @@ export default function Home() {
     <>
       <Head>
         <script {...renderSchemaScript(faqSchema)} />
+        {siteSchemas.map((schema) => (
+          <script key={schema['@type']} {...renderSchemaScript(schema)} />
+        ))}
       </Head>
-      <BlackFridayBanner />
       <div id="main-content" className={styles.page}>
         <HomeHero />
 
