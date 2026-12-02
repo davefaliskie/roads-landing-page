@@ -112,6 +112,72 @@ export function generateHowToSchema({ name, description, steps, image }) {
 }
 
 /**
+ * Generate MobileApplication schema describing the Roads Audio app
+ * @param {string} description - What the app is, in a sentence or two
+ * @returns {Object} JSON-LD MobileApplication schema
+ */
+export function generateAppSchema(description) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'MobileApplication',
+    name: 'Roads Audio',
+    description,
+    url: BASE_URL,
+    image: `${BASE_URL}/media-kit/logos/roads-audio-app-icon-1024.png`,
+    operatingSystem: 'iOS, Android',
+    applicationCategory: 'SocialNetworkingApplication',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    installUrl: [
+      'https://apps.apple.com/us/app/roads-audio-chat-with-friends/id6443961864',
+      'https://play.google.com/store/apps/details?id=com.onemanstartup.roads',
+    ],
+    author: { '@type': 'Person', name: 'Dave Faliskie', url: `${BASE_URL}/media-kit` },
+    publisher: { '@type': 'Organization', name: '1ManStartup LLC', url: 'https://1manstartup.com' },
+  };
+}
+
+/**
+ * Generate Organization schema: Roads Audio (name, logo and social profiles
+ * for this site), as part of its parent company 1ManStartup LLC
+ * @returns {Object} JSON-LD Organization schema
+ */
+export function generateOrganizationSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Roads Audio',
+    url: BASE_URL,
+    logo: `${BASE_URL}/media-kit/logos/roads-audio-app-icon-1024.png`,
+    email: 'dave@roadsaudio.com',
+    sameAs: [
+      'https://www.facebook.com/profile.php?id=61562204128726',
+      'https://www.instagram.com/roadsaudio/',
+      'https://www.linkedin.com/company/roads-audio/',
+      'https://www.tiktok.com/@roadsaudio',
+      'https://www.youtube.com/@RoadsAudio',
+    ],
+    parentOrganization: {
+      '@type': 'Organization',
+      name: '1ManStartup LLC',
+      url: 'https://1manstartup.com',
+    },
+  };
+}
+
+/**
+ * Generate WebSite schema, which gives search results the site's name
+ * @returns {Object} JSON-LD WebSite schema
+ */
+export function generateWebSiteSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Roads Audio',
+    url: BASE_URL,
+  };
+}
+
+/**
  * Renders JSON-LD script tag for Next.js Head component
  * @param {Object} schema - Schema object from any generate function
  * @returns {Object} Script props for Next.js Head/Script component

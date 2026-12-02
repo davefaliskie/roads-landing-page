@@ -4,41 +4,55 @@ const metaConfig = {
     description:
       'Chat with friends and family through collaborative voice memos. Record on your time, reply to exact moments, and keep private conversations going.',
     image: '/images/RoadsAudio-VoiceMemosConversations.jpg',
+    imageWidth: 1200,
+    imageHeight: 600,
   },
   '/travel': {
     title: 'Roads Audio - Stay Connected While Traveling',
     description:
       'Roads is a voice messaging app that helps you stay close to friends and family — even across time zones. Record and share audio updates from anywhere.',
     image: '/images/RoadsAudio-GoFarStayClose.jpg',
+    imageWidth: 1200,
+    imageHeight: 630,
   },
   '/college': {
     title: 'Roads Audio - Stay Connected with College Friends',
     description:
       'Roads is a voice messaging app that helps you stay close to your college friends as life gets busy. Send voice updates and catch up on your own time.',
     image: '/images/RoadsAudio-StayCloseToCollegeFriends.jpg',
+    imageWidth: 1200,
+    imageHeight: 630,
   },
-  '/black-friday': {
-    title: 'Roads Audio Plus Lifetime: Black Friday Deal | Roads Audio',
+  '/lifetime': {
+    title: 'Roads Audio Plus Lifetime: Pay Once | Roads Audio',
     description:
-      'Black Friday: Roads Audio Plus Lifetime is $49.99 once, Nov 26 – Dec 1, 2026. Every Plus feature, no subscription. Lifetime goes up to $99.99 after Dec 1.',
-    image: '/images/RoadsAudio-BlackFriday2026.jpg',
+      'Roads Audio Plus Lifetime is $99.99 once. Keep every Plus feature for good, with no subscription.',
+    image: '/images/RoadsAudio-VoiceMemosConversations.jpg',
+    imageWidth: 1200,
+    imageHeight: 600,
   },
   '/media-kit': {
     title: 'Roads Audio Media Kit: Story, Screenshots and Logos',
     description:
       'The story behind Roads Audio, a fact sheet, and cover images, screenshots and logos you can use when writing about the app.',
     image: '/images/RoadsAudio-VoiceMemosConversations.jpg',
+    imageWidth: 1200,
+    imageHeight: 600,
   },
   '/delete-account': {
     title: 'Roads Audio - How to delete your account',
     description: 'See how to delete your account and data from Roads.',
     image: '/images/RoadsAudio-VoiceMemosConversations.jpg',
+    imageWidth: 1200,
+    imageHeight: 600,
   },
   '/blogs': {
     title: 'Roads Audio Blog - Voice Messaging Tips, Guides & Stories',
     description:
       'Discover how to use voice messaging for staying connected, accessibility tips for blind users, private podcasting guides, and more from the Roads Audio blog.',
     image: '/images/RoadsAudio-VoiceMemosConversations.jpg',
+    imageWidth: 1200,
+    imageHeight: 600,
   },
   '/blogs/the-evolution-of-audio-from-radio-to-roads': {
     title: 'The Evolution of Audio: From Radio to Roads',

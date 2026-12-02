@@ -1,8 +1,7 @@
-// /black-friday only. Builds on Landing.module.scss (same cream, navy and
-// amber); the gold card follows the end screen of the Black Friday reels.
+// /lifetime only. Builds on Landing.module.scss (same cream, navy and
+// amber); the gold card follows the end screen of the Black Friday 2026 reels.
 $ink: #141a22;
 $navy: #12202f;
-$cream: #eeeee8;
 $paper: #fbf7ef;
 $amber: #ffc676;
 $muted: rgba(20, 26, 34, 0.72);
@@ -38,16 +37,6 @@ $line: rgba(20, 26, 34, 0.12);
   color: $ink;
 }
 
-.price_was {
-  color: $muted;
-  font-size: clamp(1.25rem, 5.5vw, 1.6rem);
-  font-weight: 700;
-
-  s {
-    text-decoration-thickness: 2px;
-  }
-}
-
 .price_now {
   font-size: clamp(2.5rem, 12vw, 3.4rem);
   font-weight: 800;
@@ -59,40 +48,6 @@ $line: rgba(20, 26, 34, 0.12);
   color: $muted;
   font-size: 1.2rem;
   font-weight: 700;
-}
-
-.hero .after {
-  margin: 0 0 1rem;
-  font-size: 1rem;
-
-  b {
-    color: $ink;
-  }
-}
-
-.hero .countdown {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin: 0.25rem 0 1.5rem;
-  color: $ink;
-  font-size: 0.95rem;
-  font-weight: 700;
-
-  &::before {
-    content: '';
-    width: 0.6rem;
-    height: 0.6rem;
-    flex: none;
-    border-radius: 50%;
-    background: #f0a33a;
-    box-shadow: 0 0 0 4px rgba(255, 198, 118, 0.45);
-  }
-}
-
-.hero .how {
-  margin: 1rem 0 0;
-  font-size: 0.95rem;
 }
 
 // Gold card --------------------------------------------------------------------
@@ -321,37 +276,6 @@ $line: rgba(20, 26, 34, 0.12);
   margin: 1.25rem 0 0;
   font-size: 0.85rem;
   text-align: center;
-}
-
-// Home page banner ---------------------------------------------------------------
-
-.promo {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.25rem 0.75rem;
-  padding: 0.7rem 1rem;
-  background: $navy;
-  color: $cream;
-  font-size: 0.92rem;
-  font-weight: 600;
-  text-align: center;
-
-  b {
-    color: $amber;
-  }
-
-  &:hover,
-  &:focus-visible {
-    color: $cream;
-    text-decoration: none;
-  }
-
-  &:hover span,
-  &:focus-visible span {
-    text-decoration: underline;
-  }
 }
 
 // Phones: the card sits between the headline and the price. Wider screens
