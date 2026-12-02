@@ -23,6 +23,12 @@ const metaConfig = {
       'Black Friday: Roads Audio Plus Lifetime is $49.99 once, Nov 26 – Dec 1, 2026. Every Plus feature, no subscription. Lifetime goes up to $99.99 after Dec 1.',
     image: '/images/RoadsAudio-BlackFriday2026.jpg',
   },
+  '/media-kit': {
+    title: 'Roads Audio Media Kit: Story, Screenshots and Logos',
+    description:
+      'The story behind Roads Audio, a fact sheet, and cover images, screenshots and logos you can use when writing about the app.',
+    image: '/images/RoadsAudio-VoiceMemosConversations.jpg',
+  },
   '/delete-account': {
     title: 'Roads Audio - How to delete your account',
     description: 'See how to delete your account and data from Roads.',

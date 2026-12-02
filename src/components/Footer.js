@@ -18,6 +18,10 @@ class Footer extends Component {
             Blog
           </Link>
           <span>|</span>
+          <Link href="/media-kit" className="btn btn-link">
+            Media Kit
+          </Link>
+          <span>|</span>
           <Link
             href="https://1manstartup.com/privacy-policy"
             target="_blank"

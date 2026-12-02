@@ -1,0 +1,494 @@
+// /media-kit only. Builds on Landing.module.scss (same cream, navy and amber).
+$ink: #141a22;
+$cream: #eeeee8;
+$paper: #fbf7ef;
+$amber: #ffc676;
+$muted: rgba(20, 26, 34, 0.72);
+$faint: rgba(20, 26, 34, 0.55);
+$line: rgba(20, 26, 34, 0.12);
+
+// Hero: the home hero without its full-screen height.
+.hero {
+  min-height: 0;
+  padding-bottom: 3.5rem;
+}
+
+.hero_inner {
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding-top: 3.5rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: $ink;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero_title {
+  max-width: 48rem;
+}
+
+.hero_subtitle {
+  max-width: 36rem;
+  margin: 1.5rem auto 0;
+  font-size: 1.15rem;
+}
+
+.zip {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  background: $ink;
+  color: $cream;
+  font-weight: 800;
+
+  span {
+    margin-left: 0.4rem;
+    font-weight: 400;
+    opacity: 0.75;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: $amber;
+    color: $ink;
+  }
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: inline-block;
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: 0 1px 0 $line;
+    color: $ink;
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    &:hover,
+    &:focus-visible {
+      background: $ink;
+      color: $cream;
+    }
+  }
+}
+
+// Fact sheet -------------------------------------------------------------------
+
+.facts {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  background: #fff;
+
+  div {
+    display: grid;
+    gap: 0.15rem 1.5rem;
+    padding: 0.9rem 0;
+  }
+
+  div + div {
+    border-top: 1px solid $line;
+  }
+
+  dt {
+    color: $muted;
+    font-weight: 400;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+}
+
+// Copy and paste descriptions ----------------------------------------------------
+
+.blurbs {
+  display: grid;
+  gap: 1rem;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+.blurb {
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: #fff;
+
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h3 {
+    margin: 0;
+    color: $faint;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.copy {
+  padding: 0.35rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: $amber;
+  color: $ink;
+  font-size: 0.85rem;
+  font-weight: 800;
+
+  &:hover,
+  &:focus-visible {
+    background: $ink;
+    color: $cream;
+  }
+}
+
+// Story --------------------------------------------------------------------------
+
+.story {
+  display: grid;
+  gap: 3rem;
+  max-width: 44rem;
+  margin: 0 auto;
+
+  p {
+    margin: 0 0 1.1rem;
+    color: $ink;
+    font-size: 1.05rem;
+  }
+
+  p:first-child {
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+  }
+}
+
+// Milestones hang off a road, like replies pinned to a recording in the player.
+.road {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0 0 0 1.75rem;
+  border-left: 6px solid $ink;
+  list-style: none;
+
+  li {
+    position: relative;
+  }
+
+  li::before {
+    content: '';
+    position: absolute;
+    top: 0.25rem;
+    left: calc(-1.75rem - 3px - 0.5rem);
+    width: 1rem;
+    height: 1rem;
+    border: 3px solid var(--pin);
+    border-radius: 50%;
+    background: $paper;
+  }
+
+  time {
+    display: block;
+    color: $faint;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  strong {
+    display: block;
+    line-height: 1.35;
+  }
+
+  span {
+    display: block;
+    color: $muted;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}
+
+.access {
+  margin-top: 4.5rem;
+}
+
+// Images -------------------------------------------------------------------------
+
+.covers {
+  display: grid;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+.shots_title {
+  margin: 3.5rem 0 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+
+  &:first-of-type {
+    margin-top: 0;
+  }
+}
+
+// Each item is a column so its Download link sits on one line across the row,
+// however many lines the caption above it takes.
+.covers,
+.shots,
+.logos {
+  > li {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.caption {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.9rem;
+  text-align: center;
+
+  strong {
+    display: block;
+    line-height: 1.35;
+  }
+
+  span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+}
+
+.download {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 0.4rem;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: $amber;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text);
+    text-decoration-thickness: 3px;
+  }
+}
+
+.logos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.logo_tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: #fff;
+
+  img {
+    width: auto;
+    max-width: 70%;
+    height: auto;
+    max-height: 70%;
+  }
+}
+
+.logo_tile_dark {
+  background: $ink;
+}
+
+.logo_icon {
+  border-radius: 22%;
+}
+
+// Coverage -----------------------------------------------------------------------
+
+.press {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0;
+  border-top: 1px solid $line;
+  list-style: none;
+
+  li {
+    display: grid;
+    gap: 0.2rem 1.5rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid $line;
+  }
+
+  time {
+    color: $faint;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  a {
+    color: $ink;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: $amber;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  span {
+    display: block;
+    color: $muted;
+    font-size: 0.95rem;
+  }
+}
+
+// Contact ------------------------------------------------------------------------
+
+// Ringed like a friend's avatar in the app.
+.founder {
+  display: block;
+  width: 7.5rem;
+  height: 7.5rem;
+  margin: 0 auto 1.25rem;
+  border: 5px solid #f4511e;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.email {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+  background: $amber;
+  color: $ink;
+  font-size: 1.1rem;
+  font-weight: 800;
+
+  &:hover,
+  &:focus-visible {
+    background: $cream;
+    color: $ink;
+  }
+}
+
+@media (min-width: 576px) {
+  .shots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .press li {
+    grid-template-columns: 9.5rem 1fr;
+  }
+
+  .facts div {
+    grid-template-columns: 10rem 1fr;
+  }
+}
+
+@media (min-width: 768px) {
+  .covers {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .logos {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .hero {
+    min-height: 0;
+    padding-bottom: 5rem;
+  }
+
+  .hero_inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero_subtitle {
+    margin-left: auto;
+  }
+
+  .story {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    max-width: none;
+    gap: 4.5rem;
+  }
+
+  .shots {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
